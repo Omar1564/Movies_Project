@@ -69,7 +69,7 @@ data/processed/      movies_processed.csv (model-ready, scaled)
                      dashboard_data.csv (original units, for Power BI)
 notebooks/           analysis.ipynb, runs top to bottom
 reports/             client_brief.pdf, client_proposal.pdf, complete_work_report.pdf
-dashboard/           Power BI project (.pbix) and a dashboard screenshot
+dashboard/           Power BI model (.pbix) and a dashboard screenshot
 ```
 
 ## Tools
