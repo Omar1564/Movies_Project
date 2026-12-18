@@ -59,7 +59,7 @@ Power BI, one page, filterable by year, country, director, writer, star and rati
 - 5,430 films, average score 6.39, estimated return on budget 186.62%, estimated profit $364.58bn, total gross $559.93bn
 - Top 10 films by profit, profit by genre, gross by year, top-rated films
 
-Open `dashboard/Movie_Sector_Model.pbip` in Power BI Desktop.
+Open `dashboard/Movie_Sector_Model.pbix` in Power BI Desktop.
 
 ## Repository layout
 
